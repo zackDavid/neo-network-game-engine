@@ -1,6 +1,8 @@
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
 #include <iostream>
+#include <vector>
+#include <string>
 
 int main()
 {
@@ -22,22 +24,34 @@ int main()
 
 
     GLFWwindow* window = glfwCreateWindow(1280, 720, "GameDevelopmentProject", nullptr, nullptr);
-    
-    glfwSetWindowPos(window, 2000, 150);
-    glfwMakeContextCurrent(window);
 
     if (window == nullptr)
     {
         std::cout << "Error creating window" <<std::endl;
         glfwTerminate();
         return -1;
-    }    
+    }
+
+    glfwSetWindowPos(window, 2000, 150);
+    glfwMakeContextCurrent(window);
 
     if (glewInit() != GLEW_OK)
     {
         glfwTerminate();
         return -1;
     }
+
+    std::vector<float> vertices =
+    {
+        0.0f, 0.5f, 0.0f,
+        -0.5f, -0.5f, 0.0f,
+        0.5f, -0.5f, 0.0f
+    };
+
+    std::string vertexShaderSource = R"(
+    #version 330 core
+    layout (location = 0) in vec3 position;
+    )";
 
     while (!glfwWindowShouldClose(window))
     {
