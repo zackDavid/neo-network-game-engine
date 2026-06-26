@@ -303,7 +303,7 @@ GLEW_STATIC_LIBRARY_DEBUG:FILEPATH=GLEW_STATIC_LIBRARY_DEBUG-NOTFOUND
 GLEW_STATIC_LIBRARY_RELEASE:FILEPATH=/usr/lib/x86_64-linux-gnu/libGLEW.a
 
 //Value Computed by CMake
-GLFW_BINARY_DIR:STATIC=/home/user/repo-root/build/glfw_build
+GLFW_BINARY_DIR:STATIC=/home/user/neo-network-game-engine/repo-root/build/glfw_build
 
 //Build the GLFW documentation
 GLFW_BUILD_DOCS:BOOL=ON
@@ -331,16 +331,16 @@ GLFW_IS_TOP_LEVEL:STATIC=OFF
 GLFW_LIBRARY_TYPE:STRING=
 
 //Value Computed by CMake
-GLFW_SOURCE_DIR:STATIC=/home/user/repo-root/thirdparty/glfw-3.4
+GLFW_SOURCE_DIR:STATIC=/home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4
 
 //Value Computed by CMake
-GameDevelopmentProject_BINARY_DIR:STATIC=/home/user/repo-root/build
+GameDevelopmentProject_BINARY_DIR:STATIC=/home/user/neo-network-game-engine/repo-root/build
 
 //Value Computed by CMake
 GameDevelopmentProject_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-GameDevelopmentProject_SOURCE_DIR:STATIC=/home/user/repo-root
+GameDevelopmentProject_SOURCE_DIR:STATIC=/home/user/neo-network-game-engine/repo-root
 
 //Path to a library.
 MATH_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libm.so
@@ -805,7 +805,7 @@ CMAKE_ADDR2LINE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_AR
 CMAKE_AR-ADVANCED:INTERNAL=1
 //This is the directory where this CMakeCache.txt was created
-CMAKE_CACHEFILE_DIR:INTERNAL=/home/user/repo-root/build
+CMAKE_CACHEFILE_DIR:INTERNAL=/home/user/neo-network-game-engine/repo-root/build
 //Major version of cmake used to create the current loaded cache
 CMAKE_CACHE_MAJOR_VERSION:INTERNAL=3
 //Minor version of cmake used to create the current loaded cache
@@ -890,7 +890,7 @@ CMAKE_HAVE_REMOVE:INTERNAL=1
 CMAKE_HAVE_SHMAT:INTERNAL=1
 //Source directory with the top level CMakeLists.txt file for this
 // project
-CMAKE_HOME_DIRECTORY:INTERNAL=/home/user/repo-root
+CMAKE_HOME_DIRECTORY:INTERNAL=/home/user/neo-network-game-engine/repo-root
 //ADVANCED property for variable: CMAKE_INSTALL_BINDIR
 CMAKE_INSTALL_BINDIR-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_INSTALL_DATADIR
