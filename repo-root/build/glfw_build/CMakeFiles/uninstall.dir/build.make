@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/user/repo-root
+CMAKE_SOURCE_DIR = /home/user/neo-network-game-engine/repo-root
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/user/repo-root/build
+CMAKE_BINARY_DIR = /home/user/neo-network-game-engine/repo-root/build
 
 # Utility rule file for uninstall.
 
@@ -67,7 +67,7 @@ include glfw_build/CMakeFiles/uninstall.dir/compiler_depend.make
 include glfw_build/CMakeFiles/uninstall.dir/progress.make
 
 glfw_build/CMakeFiles/uninstall:
-	cd /home/user/repo-root/build/glfw_build && /usr/bin/cmake -P /home/user/repo-root/build/glfw_build/cmake_uninstall.cmake
+	cd /home/user/neo-network-game-engine/repo-root/build/glfw_build && /usr/bin/cmake -P /home/user/neo-network-game-engine/repo-root/build/glfw_build/cmake_uninstall.cmake
 
 glfw_build/CMakeFiles/uninstall.dir/codegen:
 .PHONY : glfw_build/CMakeFiles/uninstall.dir/codegen
@@ -81,10 +81,10 @@ glfw_build/CMakeFiles/uninstall.dir/build: uninstall
 .PHONY : glfw_build/CMakeFiles/uninstall.dir/build
 
 glfw_build/CMakeFiles/uninstall.dir/clean:
-	cd /home/user/repo-root/build/glfw_build && $(CMAKE_COMMAND) -P CMakeFiles/uninstall.dir/cmake_clean.cmake
+	cd /home/user/neo-network-game-engine/repo-root/build/glfw_build && $(CMAKE_COMMAND) -P CMakeFiles/uninstall.dir/cmake_clean.cmake
 .PHONY : glfw_build/CMakeFiles/uninstall.dir/clean
 
 glfw_build/CMakeFiles/uninstall.dir/depend:
-	cd /home/user/repo-root/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/user/repo-root /home/user/repo-root/thirdparty/glfw-3.4 /home/user/repo-root/build /home/user/repo-root/build/glfw_build /home/user/repo-root/build/glfw_build/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/user/neo-network-game-engine/repo-root/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/user/neo-network-game-engine/repo-root /home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4 /home/user/neo-network-game-engine/repo-root/build /home/user/neo-network-game-engine/repo-root/build/glfw_build /home/user/neo-network-game-engine/repo-root/build/glfw_build/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : glfw_build/CMakeFiles/uninstall.dir/depend
 

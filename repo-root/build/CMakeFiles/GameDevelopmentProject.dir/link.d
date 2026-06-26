@@ -38,7 +38,6 @@ GameDevelopmentProject: \
   /lib/x86_64-linux-gnu/libGLdispatch.so.0 \
   /lib/x86_64-linux-gnu/libGLX.so.0 \
   /lib64/ld-linux-x86-64.so.2 \
-  /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/libgcc_s.so.1 \
   /lib/x86_64-linux-gnu/libX11.so.6 \
   /lib/x86_64-linux-gnu/libxcb.so.1 \
   /lib/x86_64-linux-gnu/libXau.so.6 \
@@ -121,8 +120,6 @@ glfw_build/src/libglfw3.a:
 /lib/x86_64-linux-gnu/libGLX.so.0:
 
 /lib64/ld-linux-x86-64.so.2:
-
-/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/libgcc_s.so.1:
 
 /lib/x86_64-linux-gnu/libX11.so.6:
 

@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -D_DEFAULT_SOURCE -D_GLFW_X11
 
-C_INCLUDES = -I/home/user/repo-root/source -I/home/user/repo-root/thirdparty/glfw-3.4/include -I/home/user/repo-root/thirdparty/glfw-3.4/src -I/home/user/repo-root/build/glfw_build/src
+C_INCLUDES = -I/home/user/neo-network-game-engine/repo-root/source -I/home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4/include -I/home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4/src -I/home/user/neo-network-game-engine/repo-root/build/glfw_build/src
 
 C_FLAGS = -std=c99 -fPIC -Wall
 

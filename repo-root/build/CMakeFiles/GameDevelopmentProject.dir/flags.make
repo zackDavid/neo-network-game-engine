@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/user/repo-root/source -I/home/user/repo-root/thirdparty/glfw-3.4/include
+CXX_INCLUDES = -I/home/user/neo-network-game-engine/repo-root/source -I/home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4/include
 
 CXX_FLAGS = 
 

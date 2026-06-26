@@ -63,8 +63,8 @@ int main()
     if (!success)
     {
         char infoLog[512];
-        glGetShaderInfoLog(vertexShader, 512, nullptr, infolog);
-        std::cerr << "ERROR:VERTEX_SHADER_COMPILATION_FAILED: " << infolog << std::endl;
+        glGetShaderInfoLog(vertexShader, 512, nullptr, infoLog);
+        std::cerr << "ERROR:VERTEX_SHADER_COMPILATION_FAILED: " << infoLog << std::endl;
     }
 
     std::string fragmentShaderSource = R"(
@@ -78,15 +78,15 @@ int main()
     )";
 
     GLuint fragmentShader = glCreateShader(GL_FRAGMENT_SHADER);
-    const char* fragmentShaderSource = fragmentShaderSource.c_str();
-    glShaderSoure(fragmentShader, 1, &fragmentShaderSourceCStr, nullptr);
-    glCompilerShader(fragmentShader);
+    const char* fragmentShaderSourceCStr = fragmentShaderSource.c_str();
+    glShaderSource(fragmentShader, 1, &fragmentShaderSourceCStr, nullptr);
+    glCompileShader(fragmentShader);
 
     glGetShaderiv(fragmentShader, GL_COMPILE_STATUS, &success);
     if (!success)
     {
-        char infoLog[512]:
-        glGetShaderInfoLog(fragmentShader, 512, nullptr, infolog);
+        char infoLog[512];
+        glGetShaderInfoLog(fragmentShader, 512, nullptr, infoLog);
         std::cerr << "ERROR:FRAGMENT_SHADER_COMPILATION_FAILED: " <<infoLog << std::endl;
     }
 
@@ -99,12 +99,12 @@ int main()
     if (!success)
     {
         char infoLog[512];
-        glGetProgramInfoLog(shaderProgram, 512, nullptr, infolog);
-        std::cerr << "ERROR:SHADER_PROGRAM_LINKING_FAILED: " << infolog << std::endl;
+        glGetProgramInfoLog(shaderProgram, 512, nullptr, infoLog);
+        std::cerr << "ERROR:SHADER_PROGRAM_LINKING_FAILED: " << infoLog << std::endl;
     }
 
     glDeleteShader(vertexShader);
-    glDeleteShader(fragmentShader)
+    glDeleteShader(fragmentShader);
 
     std::vector<float> vertices =
     {
@@ -115,14 +115,14 @@ int main()
 
     GLuint vbo;
     glGenBuffers(1, &vbo);
-    glBindBuffers(GL_ARRAY_BUFFER, vbo);
+    glBindBuffer(GL_ARRAY_BUFFER, vbo);
     glBufferData(GL_ARRAY_BUFFER, vertices.size() * sizeof(float), vertices.data(), GL_STATIC_DRAW);
     glBindBuffer(GL_ARRAY_BUFFER, 0);
 
     //vao
     GLuint vao;
     glGenVertexArrays(1, &vao);
-    glBingVertexArray(vao);
+    glBindVertexArray(vao);
     glBindBuffer(GL_ARRAY_BUFFER, vbo);
 
     glVertexAttribPointer(0, 3, GL_FLOAT, false, 3 * sizeof(float), (void*)0);
@@ -137,7 +137,7 @@ int main()
         glClear(GL_COLOR_BUFFER_BIT);
 
         glUseProgram(shaderProgram);
-        glBindVerteArray(vao);
+        glBindVertexArray(vao);
         glDrawArrays(GL_TRIANGLES, 0, 3);
 
         glfwSwapBuffers(window);

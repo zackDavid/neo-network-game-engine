@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/user/repo-root/source/main.cpp" "CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o" "gcc" "CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o.d"
+  "/home/user/neo-network-game-engine/repo-root/source/main.cpp" "CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o" "gcc" "CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o.d"
   "" "GameDevelopmentProject" "gcc" "CMakeFiles/GameDevelopmentProject.dir/link.d"
   )
 

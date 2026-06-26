@@ -1,9 +1,9 @@
 
-if (NOT EXISTS "/home/user/repo-root/build/glfw_build/install_manifest.txt")
-    message(FATAL_ERROR "Cannot find install manifest: \"/home/user/repo-root/build/glfw_build/install_manifest.txt\"")
+if (NOT EXISTS "/home/user/neo-network-game-engine/repo-root/build/glfw_build/install_manifest.txt")
+    message(FATAL_ERROR "Cannot find install manifest: \"/home/user/neo-network-game-engine/repo-root/build/glfw_build/install_manifest.txt\"")
 endif()
 
-file(READ "/home/user/repo-root/build/glfw_build/install_manifest.txt" files)
+file(READ "/home/user/neo-network-game-engine/repo-root/build/glfw_build/install_manifest.txt" files)
 string(REGEX REPLACE "\n" ";" files "${files}")
 
 foreach (file ${files})

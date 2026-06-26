@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/user/repo-root
+CMAKE_SOURCE_DIR = /home/user/neo-network-game-engine/repo-root
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/user/repo-root/build
+CMAKE_BINARY_DIR = /home/user/neo-network-game-engine/repo-root/build
 
 # Utility rule file for update_mappings.
 
@@ -67,8 +67,8 @@ include glfw_build/src/CMakeFiles/update_mappings.dir/compiler_depend.make
 include glfw_build/src/CMakeFiles/update_mappings.dir/progress.make
 
 glfw_build/src/CMakeFiles/update_mappings:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/user/repo-root/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Updating gamepad mappings from upstream repository"
-	cd /home/user/repo-root/thirdparty/glfw-3.4/src && /usr/bin/cmake -P /home/user/repo-root/thirdparty/glfw-3.4/CMake/GenerateMappings.cmake mappings.h.in mappings.h
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/user/neo-network-game-engine/repo-root/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Updating gamepad mappings from upstream repository"
+	cd /home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4/src && /usr/bin/cmake -P /home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4/CMake/GenerateMappings.cmake mappings.h.in mappings.h
 
 glfw_build/src/CMakeFiles/update_mappings.dir/codegen:
 .PHONY : glfw_build/src/CMakeFiles/update_mappings.dir/codegen
@@ -82,10 +82,10 @@ glfw_build/src/CMakeFiles/update_mappings.dir/build: update_mappings
 .PHONY : glfw_build/src/CMakeFiles/update_mappings.dir/build
 
 glfw_build/src/CMakeFiles/update_mappings.dir/clean:
-	cd /home/user/repo-root/build/glfw_build/src && $(CMAKE_COMMAND) -P CMakeFiles/update_mappings.dir/cmake_clean.cmake
+	cd /home/user/neo-network-game-engine/repo-root/build/glfw_build/src && $(CMAKE_COMMAND) -P CMakeFiles/update_mappings.dir/cmake_clean.cmake
 .PHONY : glfw_build/src/CMakeFiles/update_mappings.dir/clean
 
 glfw_build/src/CMakeFiles/update_mappings.dir/depend:
-	cd /home/user/repo-root/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/user/repo-root /home/user/repo-root/thirdparty/glfw-3.4/src /home/user/repo-root/build /home/user/repo-root/build/glfw_build/src /home/user/repo-root/build/glfw_build/src/CMakeFiles/update_mappings.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/user/neo-network-game-engine/repo-root/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/user/neo-network-game-engine/repo-root /home/user/neo-network-game-engine/repo-root/thirdparty/glfw-3.4/src /home/user/neo-network-game-engine/repo-root/build /home/user/neo-network-game-engine/repo-root/build/glfw_build/src /home/user/neo-network-game-engine/repo-root/build/glfw_build/src/CMakeFiles/update_mappings.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : glfw_build/src/CMakeFiles/update_mappings.dir/depend
 
