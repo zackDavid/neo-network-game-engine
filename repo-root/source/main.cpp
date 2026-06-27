@@ -123,7 +123,7 @@ int main()
     {
         0, 1, 2,
         0, 2, 3
-    }
+    };
 
     GLuint vbo;
     glGenBuffers(1, &vbo);
@@ -134,7 +134,7 @@ int main()
     GLuint ebo;
     glGenBuffers(1, &ebo);
     glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, ebo);
-    glBufferData(GL_ELEMENT_ARRAY_BUFFER, indices.size() * sizeof(usigned int), indices.data(), GL_STATIC_DRAW);
+    glBufferData(GL_ELEMENT_ARRAY_BUFFER, indices.size() * sizeof(unsigned int), indices.data(), GL_STATIC_DRAW);
     glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, 0);
 
     //vao
