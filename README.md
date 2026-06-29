@@ -9,3 +9,6 @@ Game engine intent with C++ and OpenGL
 
 ## Hello-rectangle
 ![hello-rectangle](https://github.com/zackDavid/neo-network-game-engine/blob/main/repo-root/engine-images/the-first-rectangle.png)
+
+## Hello gpu-uniform
+![hello-gpu-uniform](https://github.com/zackDavid/neo-network-game-engine/blob/main/repo-root/engine-images/the-first-gpu-uniform.png)
