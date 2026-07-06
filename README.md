@@ -14,4 +14,4 @@ Game engine intent with C++ and OpenGL
 ![hello-gpu-uniform](https://github.com/zackDavid/neo-network-game-engine/blob/main/repo-root/engine-images/the-first-gpu-uniform.png)
 
 ## Hello offset
-![hello-offset](repo-root/engine-images/hello-offset.gif)
+![hello-offset](https://github.com/zackDavid/neo-network-game-engine/blob/main/repo-root/engine-images/hello-offset.gif)
