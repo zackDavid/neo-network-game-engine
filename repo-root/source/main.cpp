@@ -22,6 +22,13 @@ struct Vec2i
     }
 };
 
+struct vec3
+{
+    float r, g, b;
+    Vec3() : r(0.0f), g(0.0f), b(0.0f) {}
+    Vec3(float r, float g, float b) : r(r), g(g), b(b) {}
+};
+
 Vec2 offset;
 
 void keyCallback(GLFWwindow* window, int key, int scanCode, int action, int mods)
