@@ -59,7 +59,7 @@ int main()
     glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
 
 
-    GLFWwindow* window = glfwCreateWindow(1280, 720, "GameDevelopmentProject", nullptr, nullptr);
+    GLFWwindow* window = glfwCreateWindow(1280, 720, "Experiment", nullptr, nullptr);
 
     if (window == nullptr)
     {
