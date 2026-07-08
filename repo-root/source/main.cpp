@@ -58,8 +58,18 @@ bool gameStarted = false;
 float timeSinceLastUpdate = 0.0f;
 float snakeSpeed = UPDATE_INTERVAL;
 
+std::string vertexShaderSource = R"(
+   #version 330 core
+   layout (location = 0) in vec2 aPos;
+   uniform vec2 uScale;
 
-Vec2 offset;
+   void main() {
+        vec2 position = (aPos * uScale) + uOffset;
+        gl_Position = vec4(position, 0.0, 1.0);     
+   }
+)";
+
+
 
 void keyCallback(GLFWwindow* window, int key, int scanCode, int action, int mods)
 {
