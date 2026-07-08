@@ -40,6 +40,14 @@ const float UPDATE_INTERVAL = 0.15f;
 const float CELL_WIDTH = 2.0f / GRID_WIDTH;
 const float CELL_HEIGHT = 2.0f / GRID_HEIGHT;
 
+enum class Direction
+{
+    Up,
+    Down,
+    Left,
+    Right,
+    None
+};
 
 Vec2 offset;
 
