@@ -49,6 +49,16 @@ enum class Direction
     None
 };
 
+Direction snakeDir = Direction::None;
+std::vector<Vec2i> snake = {Vec2i(5, 10), Vec2i(4, 10), Vec2i(3, 10) };
+Vec2i fruit;
+int score = 0;
+bool gameOver = false;
+bool gameStarted = false;
+float timeSinceLastUpdate = 0.0f;
+float snakeSpeed = UPDATE_INTERVAL;
+
+
 Vec2 offset;
 
 void keyCallback(GLFWwindow* window, int key, int scanCode, int action, int mods)
