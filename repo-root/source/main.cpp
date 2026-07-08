@@ -3,6 +3,11 @@
 #include <iostream>
 #include <vector>
 #include <string>
+#include <random>
+#include <chrono>
+#include <cmath>
+#include <map>
+#include <string>
 
 struct Vec2
 {
@@ -28,6 +33,13 @@ struct vec3
     Vec3() : r(0.0f), g(0.0f), b(0.0f) {}
     Vec3(float r, float g, float b) : r(r), g(g), b(b) {}
 };
+
+const int GRID_WIDTH = 20;
+const int GRID_HEIGHT = 20;
+const float UPDATE_INTERVAL = 0.15f;
+const float CELL_WIDTH = 2.0f / GRID_WIDTH;
+const float CELL_HEIGHT = 2.0f / GRID_HEIGHT;
+
 
 Vec2 offset;
 
