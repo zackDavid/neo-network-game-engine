@@ -1,1 +1,1 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/GameDevelopmentProject.dir/link.d CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o -o GameDevelopmentProject  glfw_build/src/libglfw3.a /usr/lib/x86_64-linux-gnu/libGLEW.so /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/libGLU.so /usr/lib/x86_64-linux-gnu/librt.a -lm -ldl
+/usr/bin/c++ CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o -o GameDevelopmentProject  glfw_build/src/libglfw3.a libglew.a /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/librt.a -lm -ldl 

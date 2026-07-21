@@ -1,5 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/GameDevelopmentProject.dir/link.d"
   "CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o"
   "CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o.d"
   "GameDevelopmentProject"

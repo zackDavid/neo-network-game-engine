@@ -1,0 +1,58 @@
+# Build directories
+/build/
+/bin/
+/out/
+/obj/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.cmake
+!CMakeLists.txt
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local environment / package manager
+.env
+.env.*
+
+# Test and coverage outputs
+Testing/
+coverage/
+*.gcda
+*.gcno
+
+# GLFW/GLEW generated artifacts
+thirdparty/glfw-3.4/build/
+thirdparty/glfw-3.4/src/*.a
+thirdparty/glfw-3.4/src/*.so
+thirdparty/glfw-3.4/src/*.dll
+thirdparty/glew/build/
+thirdparty/glew/*.a
+thirdparty/glew/*.so
+thirdparty/glew/*.dll
