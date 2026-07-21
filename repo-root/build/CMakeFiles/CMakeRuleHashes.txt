@@ -1,3 +1,21 @@
 # Hashes of file build rules.
-3f9ab6b46169755520112ec0696e2fa6 glfw_build/CMakeFiles/uninstall
-bc21b94926dbd465a5d39d50d5112c27 glfw_build/src/CMakeFiles/update_mappings
+707589da85d4996b500146442c31c101 engine_build/glfw_build/CMakeFiles/uninstall
+b49f4484cce044e91b2795a0d1ce8c73 engine_build/glfw_build/src/CMakeFiles/update_mappings
+95fa58c0ccc6604d8787cf0dcfab47ae engine_build/glfw_build/src/fractional-scale-v1-client-protocol-code.h
+c7a9b7de5858928c592f00efe77af24e engine_build/glfw_build/src/fractional-scale-v1-client-protocol.h
+1fcd12fd053d38041c8c5056634add9c engine_build/glfw_build/src/idle-inhibit-unstable-v1-client-protocol-code.h
+de518a3ee569910cd1e162af2817f9b1 engine_build/glfw_build/src/idle-inhibit-unstable-v1-client-protocol.h
+2d1183c056b198cab0a706f60e6e1275 engine_build/glfw_build/src/pointer-constraints-unstable-v1-client-protocol-code.h
+bc21bce607befb2120483a704a0825ae engine_build/glfw_build/src/pointer-constraints-unstable-v1-client-protocol.h
+7fb6a9cce3f692810eb23ee704017dd7 engine_build/glfw_build/src/relative-pointer-unstable-v1-client-protocol-code.h
+2efd6a30626e05d3d32afa3c6ff311cf engine_build/glfw_build/src/relative-pointer-unstable-v1-client-protocol.h
+7074db1ffe32d64713b2a39b5d5ab0f8 engine_build/glfw_build/src/viewporter-client-protocol-code.h
+8f52db52bc1a4835904e1b0cb0307b16 engine_build/glfw_build/src/viewporter-client-protocol.h
+9e8f728ad44e0eefe55cafee86fac4d2 engine_build/glfw_build/src/wayland-client-protocol-code.h
+6fd25e53aca56f7fbc3edc1b75abc91b engine_build/glfw_build/src/wayland-client-protocol.h
+35e71e2327725a6f0e72364f3116999e engine_build/glfw_build/src/xdg-activation-v1-client-protocol-code.h
+a870d74fe3d13412055ff448f7be65f2 engine_build/glfw_build/src/xdg-activation-v1-client-protocol.h
+6e8f76f5c56aa74d86697ebb9841bcad engine_build/glfw_build/src/xdg-decoration-unstable-v1-client-protocol-code.h
+82cc72df467a7fcdeda4153f27c53888 engine_build/glfw_build/src/xdg-decoration-unstable-v1-client-protocol.h
+a53578ea2770ba49f95f8c4f3728d9d5 engine_build/glfw_build/src/xdg-shell-client-protocol-code.h
+0af9c935165797045d48021379477ad7 engine_build/glfw_build/src/xdg-shell-client-protocol.h

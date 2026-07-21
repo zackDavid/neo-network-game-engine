@@ -92,11 +92,11 @@ GameDevelopmentProject_EXTERNAL_OBJECTS =
 
 GameDevelopmentProject: CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.o
 GameDevelopmentProject: CMakeFiles/GameDevelopmentProject.dir/build.make
-GameDevelopmentProject: glfw_build/src/libglfw3.a
-GameDevelopmentProject: libglew.a
-GameDevelopmentProject: /usr/lib/x86_64-linux-gnu/libGL.so
+GameDevelopmentProject: engine_build/libEngine.a
+GameDevelopmentProject: engine_build/glfw_build/src/libglfw3.a
 GameDevelopmentProject: /usr/lib/x86_64-linux-gnu/librt.a
 GameDevelopmentProject: /usr/lib/x86_64-linux-gnu/libm.so
+GameDevelopmentProject: engine_build/libglew.a
 GameDevelopmentProject: CMakeFiles/GameDevelopmentProject.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/zakku/neo-network-game-engine/repo-root/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable GameDevelopmentProject"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/GameDevelopmentProject.dir/link.txt --verbose=$(VERBOSE)

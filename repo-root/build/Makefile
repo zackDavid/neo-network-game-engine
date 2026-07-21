@@ -175,6 +175,19 @@ GameDevelopmentProject/fast:
 .PHONY : GameDevelopmentProject/fast
 
 #=============================================================================
+# Target rules for targets named Engine
+
+# Build rule for target.
+Engine: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Engine
+.PHONY : Engine
+
+# fast build rule for target.
+Engine/fast:
+	$(MAKE) $(MAKESILENT) -f engine_build/CMakeFiles/Engine.dir/build.make engine_build/CMakeFiles/Engine.dir/build
+.PHONY : Engine/fast
+
+#=============================================================================
 # Target rules for targets named glew
 
 # Build rule for target.
@@ -184,7 +197,7 @@ glew: cmake_check_build_system
 
 # fast build rule for target.
 glew/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/glew.dir/build.make CMakeFiles/glew.dir/build
+	$(MAKE) $(MAKESILENT) -f engine_build/CMakeFiles/glew.dir/build.make engine_build/CMakeFiles/glew.dir/build
 .PHONY : glew/fast
 
 #=============================================================================
@@ -197,7 +210,7 @@ uninstall: cmake_check_build_system
 
 # fast build rule for target.
 uninstall/fast:
-	$(MAKE) $(MAKESILENT) -f glfw_build/CMakeFiles/uninstall.dir/build.make glfw_build/CMakeFiles/uninstall.dir/build
+	$(MAKE) $(MAKESILENT) -f engine_build/glfw_build/CMakeFiles/uninstall.dir/build.make engine_build/glfw_build/CMakeFiles/uninstall.dir/build
 .PHONY : uninstall/fast
 
 #=============================================================================
@@ -210,7 +223,7 @@ glfw: cmake_check_build_system
 
 # fast build rule for target.
 glfw/fast:
-	$(MAKE) $(MAKESILENT) -f glfw_build/src/CMakeFiles/glfw.dir/build.make glfw_build/src/CMakeFiles/glfw.dir/build
+	$(MAKE) $(MAKESILENT) -f engine_build/glfw_build/src/CMakeFiles/glfw.dir/build.make engine_build/glfw_build/src/CMakeFiles/glfw.dir/build
 .PHONY : glfw/fast
 
 #=============================================================================
@@ -223,7 +236,7 @@ update_mappings: cmake_check_build_system
 
 # fast build rule for target.
 update_mappings/fast:
-	$(MAKE) $(MAKESILENT) -f glfw_build/src/CMakeFiles/update_mappings.dir/build.make glfw_build/src/CMakeFiles/update_mappings.dir/build
+	$(MAKE) $(MAKESILENT) -f engine_build/glfw_build/src/CMakeFiles/update_mappings.dir/build.make engine_build/glfw_build/src/CMakeFiles/update_mappings.dir/build
 .PHONY : update_mappings/fast
 
 source/main.o: source/main.cpp.o
@@ -250,30 +263,6 @@ source/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/GameDevelopmentProject.dir/build.make CMakeFiles/GameDevelopmentProject.dir/source/main.cpp.s
 .PHONY : source/main.cpp.s
 
-thirdparty/glew/src/glew.o: thirdparty/glew/src/glew.c.o
-.PHONY : thirdparty/glew/src/glew.o
-
-# target to build an object file
-thirdparty/glew/src/glew.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/glew.dir/build.make CMakeFiles/glew.dir/thirdparty/glew/src/glew.c.o
-.PHONY : thirdparty/glew/src/glew.c.o
-
-thirdparty/glew/src/glew.i: thirdparty/glew/src/glew.c.i
-.PHONY : thirdparty/glew/src/glew.i
-
-# target to preprocess a source file
-thirdparty/glew/src/glew.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/glew.dir/build.make CMakeFiles/glew.dir/thirdparty/glew/src/glew.c.i
-.PHONY : thirdparty/glew/src/glew.c.i
-
-thirdparty/glew/src/glew.s: thirdparty/glew/src/glew.c.s
-.PHONY : thirdparty/glew/src/glew.s
-
-# target to generate assembly for a file
-thirdparty/glew/src/glew.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/glew.dir/build.make CMakeFiles/glew.dir/thirdparty/glew/src/glew.c.s
-.PHONY : thirdparty/glew/src/glew.c.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -288,15 +277,13 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... uninstall"
 	@echo "... update_mappings"
+	@echo "... Engine"
 	@echo "... GameDevelopmentProject"
 	@echo "... glew"
 	@echo "... glfw"
 	@echo "... source/main.o"
 	@echo "... source/main.i"
 	@echo "... source/main.s"
-	@echo "... thirdparty/glew/src/glew.o"
-	@echo "... thirdparty/glew/src/glew.i"
-	@echo "... thirdparty/glew/src/glew.s"
 .PHONY : help
 
 
