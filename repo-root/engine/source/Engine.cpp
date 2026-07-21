@@ -16,4 +16,10 @@ namespace eng
     {
 
     }
+
+    void Engine::SetApplication(Application* app)
+    {
+
+    }
+    Application* Engine::GetApplication();
 }
